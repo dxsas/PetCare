@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar"></div>
+    <header class="header">
+        <div class="logo-block">
+            <img src="img/main_logo.png" alt="PetCare" class="logo">
+        </div>
+        <div class="description-block">
+            <p>Здесь вы можете наблюдать за здоровьем и ростом своего любимого пушистого или не пушистого хвостика</p>
+            <a href="#" class="button-create">Создать карточку</a>
+        </div>
+    </header>
+    <main class="main">
+        <section class="welcome">
+            <div class="center-section">
+                <a href="calendar.html" class="section-item section-calendar">
+                    <img src="img/calendar.png" alt="Календарь">
+                    <span>Календарь</span>
+                </a>
+                <img src="img/strelka_left_verh.png" class="arrow arrow-left-top">
+                <div class="puppy">
+                    <img src="img/dog.png" alt="Щенок">
+                </div>
+                <img src="img/strelka_right_verh.png" class="arrow arrow-right-top">
+                <a href="card.html" class="section-item section-card">
+                    <img src="img/carta_hvostika.png" alt="Карточка хвостика">
+                    <span>Карточка хвостика</span>
+                </a>
+                <img src="img/strelka_left_niz.png" class="arrow arrow-left-bottom">
+                <a href="diary.html" class="section-item section-diary">
+                    <img src="img/dnevnik.png" alt="Дневник питания">
+                    <span>Дневник питания</span>
+                </a>
+                <img src="img/strelka_right_niz.png" class="arrow arrow-right-bottom">
+                <a href="reminders.html" class="section-item section-reminders">
+                    <img src="img/napominania.png" alt="Напоминания">
+                    <span>Напоминания</span>
+                </a>
+            </div>
+        </section>
+        <div class="clouds">
+            <img src="img/clouds_1.png" alt="" class="clouds-img">
+        </div>
+    </main>
+    <section id="card" class="card-section">
+        <div class="pet-card">
+            <img src="img/logo_mini.png" alt="PetCare" class="card-logo-img">
+            <div class="card-line"></div>
+            <div class="photo-frame">
+                <input type="file" id="pet-photo" accept="image/*" style="display: none;">
+                <label for="pet-photo" class="photo-label">
+                    <span class="photo-placeholder">+</span>
+                </label>
+            </div>
+            <div class="card-info">
+                <span class="info-value" contenteditable="true" data-placeholder="Имя"></span>
+                <span class="info-value" contenteditable="true" data-placeholder="Возраст"></span>
+                <span class="info-value" contenteditable="true" data-placeholder="Вид животного"></span>
+                <span class="info-value" contenteditable="true" data-placeholder="Порода"></span>
+                <span class="info-value" contenteditable="true" data-placeholder="Рост"></span>
+            </div>
+            <div class="card-buttons">
+                <button class="bone-button">
+                    <img src="img/delete.png" alt="Удалить" class="bone-img">
+                    <span class="bone-text">Удалить</span>
+                </button>
+                <button class="bone-button">
+                    <img src="img/download.png" alt="Сохранить" class="bone-img">
+                    <span class="bone-text">Сохранить</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section id="calendar" class="calendar-section">
+        <div class="calendar-header">
+            <a href="#" class="arrow-nav">‹</a>
+            <div class="month-title">
+                <h1>DECEMBER</h1>
+                <h2>2026</h2>
+            </div>
+            <a href="#" class="arrow-nav">›</a>
+        </div>
+        <div class="calendar-grid">
+            <div class="day-name">ПН</div>
+            <div class="day-name">ВТ</div>
+            <div class="day-name">СР</div>
+            <div class="day-name">ЧТ</div>
+            <div class="day-name">ПТ</div>
+            <div class="day-name">СБ</div>
+            <div class="day-name">ВС</div>
+            <div class="day-cell" contenteditable="true"></div>
+            <div class="day-cell" contenteditable="true">1</div>
+            <div class="day-cell" contenteditable="true">2</div>
+            <div class="day-cell" contenteditable="true">3</div>
+            <div class="day-cell" contenteditable="true">4</div>
+            <div class="day-cell" contenteditable="true">5</div>
+            <div class="day-cell" contenteditable="true">6</div>
+            <div class="day-cell" contenteditable="true">7</div>
+            <div class="day-cell" contenteditable="true">8</div>
+            <div class="day-cell" contenteditable="true">9</div>
+            <div class="day-cell" contenteditable="true">10</div>
+            <div class="day-cell" contenteditable="true">11</div>
+            <div class="day-cell" contenteditable="true">12</div>
+            <div class="day-cell" contenteditable="true">13</div>
+            <div class="day-cell" contenteditable="true">14</div>
+            <div class="day-cell" contenteditable="true">15</div>
+            <div class="day-cell" contenteditable="true">16</div>
+            <div class="day-cell" contenteditable="true">17</div>
+            <div class="day-cell" contenteditable="true">18</div>
+            <div class="day-cell" contenteditable="true">19</div>
+            <div class="day-cell" contenteditable="true">20</div>
+            <div class="day-cell" contenteditable="true">21</div>
+            <div class="day-cell" contenteditable="true">22</div>
+            <div class="day-cell" contenteditable="true">23</div>
+            <div class="day-cell" contenteditable="true">24</div>
+            <div class="day-cell" contenteditable="true">25</div>
+            <div class="day-cell" contenteditable="true">26</div>
+            <div class="day-cell" contenteditable="true">27</div>
+            <div class="day-cell" contenteditable="true">28</div>
+            <div class="day-cell" contenteditable="true">29</div>
+            <div class="day-cell" contenteditable="true">30</div>
+            <div class="day-cell today" contenteditable="true">31</div>
+            <div class="day-cell" contenteditable="true"></div>
+            <div class="day-cell" contenteditable="true"></div>
+            <div class="day-cell" contenteditable="true"></div>
+        </div>
+        <div class="bone-logo">
+            <img src="img/KostLogo.png" alt="PetCare">
+        </div>
+    </section>

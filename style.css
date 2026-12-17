@@ -1,0 +1,509 @@
+html, body {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Brygada 1918", Arial, sans-serif;
+    background-color: #FDF8F0;
+    color: #2D3142;
+}
+
+.top-bar {
+    background-color: #F6E9E9;
+    padding: 6px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.header {
+    display: flex;
+    padding: 20px 120px 0px 120px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.logo-block {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 460px;
+    margin-top: -30px;
+    margin-left: 100px;
+}
+
+.logo {
+    width: 365px;
+    height: 225px;
+    object-fit: contain;
+}
+
+.description-block {
+    padding-top: 20px;
+    width: 380px;
+    margin-right: 60px;
+}
+
+.description-block p {
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #2D3142;
+    margin: 0 0 20px 0;
+}
+
+.button-create {
+    display: inline-block;
+    background-color: #13401333;
+    color: #134013;
+    padding: 10px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    border: none;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.button-create:hover {
+    background-color: #B8D4B0;
+}
+
+.main {
+    padding: 0px 120px 0px 120px;
+    position: relative;
+}
+
+.welcome {
+    padding-top: 20px;
+}
+
+.center-section {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.puppy {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 320px;
+    height: 320px;
+    z-index: 2;
+}
+
+.puppy img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.section-item {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    gap: 10px;
+    z-index: 3;
+}
+
+.section-item:hover {
+    transform: scale(1.08);
+}
+
+.section-item span {
+    font-family: "Brygada 1918", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #2D3142;
+}
+
+.section-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.section-diary img {
+    width: 160px;
+    height: 160px;
+}
+
+.section-card img {
+    width: 120px;
+    height: 120px;
+}
+
+.section-reminders img {
+    width: 100px;
+    height: 100px;
+}
+
+.section-diary span {
+    position: relative;
+    top: -35px;
+    left: 0;
+}
+
+.section-card span {
+    position: relative;
+    top: -35px;
+    left: 20px;
+}
+
+.section-calendar {
+    top: 20px;
+    left: 170px;
+}
+
+.section-diary {
+    bottom: 110px;
+    left: 190px;
+}
+
+.section-card {
+    top: -60px;
+    right: 190px;
+}
+
+.section-reminders {
+    bottom: 160px;
+    right: 220px;
+}
+
+.arrow {
+    position: absolute;
+    width: 70px;
+    height: auto;
+    z-index: 1;
+}
+
+.arrow-left-top {
+    top: 80px;
+    left: 310px;
+}
+
+.arrow-left-bottom {
+    bottom: 200px;
+    left: 330px;
+}
+
+.arrow-right-top {
+    top: 20px;
+    right: 320px;
+}
+
+.arrow-right-bottom {
+    bottom: 250px;
+    right: 340px;
+}
+
+.clouds-img {
+    position: fixed;
+    bottom: -100px;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+}
+
+.card-section {
+    background-color: #FADCF4;
+    padding: 80px 0px 120px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.pet-card {
+    background-color: #FDF8F0;
+    border-radius: 24px;
+    width: 700px;
+    height: 460px;
+    position: relative;
+}
+
+.card-logo-img {
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    width: 140px;
+    height: auto;
+}
+
+.card-line {
+    position: absolute;
+    top: 50px;
+    right: 40px;
+    width: 220px;
+    height: 3px;
+    background-color: #2E7D32;
+}
+
+.photo-frame {
+    position: absolute;
+    top: 65px;
+    left: 40px;
+    width: 230px;
+    height: 330px;
+    background-color: #FFFFFF;
+    border: 2px solid #2E7D32;
+    border-radius: 10px;
+}
+
+.photo-label {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.photo-placeholder {
+    font-size: 48px;
+    color: #00000040;
+}
+
+.card-info {
+    position: absolute;
+    top: 100px;
+    right: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.info-value {
+    font-family: "Brygada 1918", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #2E7D3280;
+    width: 280px;
+    text-align: right;
+    outline: none;
+}
+
+.info-value:empty::before {
+    content: attr(data-placeholder);
+}
+
+.card-buttons {
+    position: absolute;
+    bottom: 25px;
+    right: 35px;
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+
+.bone-button {
+    position: relative;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.bone-img {
+    display: block;
+    width: 130px;
+    height: auto;
+}
+
+.bone-text {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Brygada 1918", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.calendar-section {
+    background-color: #FDF8F0;
+    padding: 40px 120px 120px 120px;
+    position: relative;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 60px 0px 60px;
+}
+
+.month-title {
+    text-align: center;
+}
+
+.month-title h1 {
+    margin: 0;
+    font-family: "Dancing Script", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 1;
+    color: #2E7D32;
+}
+
+.month-title h2 {
+    margin: 0;
+    font-family: "Dancing Script", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.2;
+    color: #2E7D32;
+}
+
+.arrow-nav {
+    font-family: "Brygada 1918", Arial, sans-serif;
+    font-size: 90px;
+    font-weight: 400;
+    line-height: 1;
+    color: #2E7D32;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto;
+    padding: 40px 0px 0px 0px;
+}
+
+.day-name,
+.day-cell {
+    font-family: "Brygada 1918", Arial, sans-serif;
+    font-size: 20px;
+    color: #2E7D32;
+    padding: 12px 0px 0px 12px;
+    height: 80px;
+    border-color: #2E7D32;
+    border-style: solid;
+    border-width: 0px 1px 1px 0px;
+    box-sizing: border-box;
+}
+
+.day-name {
+    font-weight: 500;
+    padding: 0px 0px 12px 12px;
+}
+
+.day-cell {
+    font-weight: 400;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+}
+
+.day-name:nth-child(7n),
+.day-cell:nth-child(7n) {
+    border-width: 0px 0px 1px 0px;
+}
+
+.day-cell:nth-child(n+36) {
+    border-width: 0px 1px 0px 0px;
+}
+
+.day-cell:nth-child(n+36):nth-child(7n) {
+    border-width: 0px 0px 0px 0px;
+}
+
+.day-cell.today {
+    font-weight: 500;
+    color: #E91E8C;
+}
+
+.day-with-note {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 0px 0px 12px;
+}
+
+.day-with-note .day-number {
+    font-family: "Brygada 1918", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #2E7D32;
+    line-height: 1;
+}
+
+.day-note {
+    font-family: "Brygada 1918", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+    color: #2E7D32;
+    line-height: 1.2;
+    margin-top: 4px;
+    width: 100%;
+}
+
+.bone-logo {
+    position: absolute;
+    bottom: 30px;
+    left: 0px;
+}
+
+.bone-logo img {
+    width: 180px;
+    height: auto;
+}
+
+@font-face {
+    font-family: "Dancing Script";
+    src: url("../font/DancingScript-Regular.ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Dancing Script";
+    src: url("../font/DancingScript-Bold.ttf");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Brygada 1918";
+    src: url("../font/Brygada1918-Regular.ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Brygada 1918";
+    src: url("../font/Brygada1918-Medium.ttf");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Brygada 1918";
+    src: url("../font/Brygada1918-Bold.ttf");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

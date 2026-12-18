@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,13 +14,14 @@
         </div>
         <div class="description-block">
             <p>Здесь вы можете наблюдать за здоровьем и ростом своего любимого пушистого или не пушистого хвостика</p>
-            <a href="#" class="button-create">Создать карточку</a>
+            <a href="#card" class="button-create">Создать карточку</a>
         </div>
     </header>
+
     <main class="main">
         <section class="welcome">
             <div class="center-section">
-                <a href="calendar.html" class="section-item section-calendar">
+                <a href="#calendar" class="section-item section-calendar">
                     <img src="img/calendar.png" alt="Календарь">
                     <span>Календарь</span>
                 </a>
@@ -28,17 +30,17 @@
                     <img src="img/dog.png" alt="Щенок">
                 </div>
                 <img src="img/strelka_right_verh.png" class="arrow arrow-right-top">
-                <a href="card.html" class="section-item section-card">
+                <a href="#card" class="section-item section-card">
                     <img src="img/carta_hvostika.png" alt="Карточка хвостика">
                     <span>Карточка хвостика</span>
                 </a>
                 <img src="img/strelka_left_niz.png" class="arrow arrow-left-bottom">
-                <a href="diary.html" class="section-item section-diary">
+                <a href="#diary" class="section-item section-diary">
                     <img src="img/dnevnik.png" alt="Дневник питания">
                     <span>Дневник питания</span>
                 </a>
                 <img src="img/strelka_right_niz.png" class="arrow arrow-right-bottom">
-                <a href="reminders.html" class="section-item section-reminders">
+                <a href="#reminders" class="section-item section-reminders">
                     <img src="img/napominania.png" alt="Напоминания">
                     <span>Напоминания</span>
                 </a>
@@ -48,13 +50,14 @@
             <img src="img/clouds_1.png" alt="" class="clouds-img">
         </div>
     </main>
+
     <section id="card" class="card-section">
-        <div class="pet-card">
+        <div class="pet-card" id="pet-card">
             <img src="img/logo_mini.png" alt="PetCare" class="card-logo-img">
             <div class="card-line"></div>
             <div class="photo-frame">
                 <input type="file" id="pet-photo" accept="image/*" style="display: none;">
-                <label for="pet-photo" class="photo-label">
+                <label for="pet-photo" class="photo-label" id="photo-label">
                     <span class="photo-placeholder">+</span>
                 </label>
             </div>
@@ -66,25 +69,26 @@
                 <span class="info-value" contenteditable="true" data-placeholder="Рост"></span>
             </div>
             <div class="card-buttons">
-                <button class="bone-button">
+                <button type="button" class="bone-button" id="card-delete-btn">
                     <img src="img/delete.png" alt="Удалить" class="bone-img">
                     <span class="bone-text">Удалить</span>
                 </button>
-                <button class="bone-button">
+                <button type="button" class="bone-button" id="card-save-btn">
                     <img src="img/download.png" alt="Сохранить" class="bone-img">
-                    <span class="bone-text">Сохранить</span>
+                    <span class="bone-text" id="card-save-text">Сохранить</span>
                 </button>
             </div>
         </div>
     </section>
+
     <section id="calendar" class="calendar-section">
         <div class="calendar-header">
-            <a href="#" class="arrow-nav">‹</a>
+            <a href="#calendar" class="arrow-nav" id="prev-month">‹</a>
             <div class="month-title">
-                <h1>DECEMBER</h1>
-                <h2>2026</h2>
+                <h1 id="month-name">DECEMBER</h1>
+                <h2 id="year-num">2026</h2>
             </div>
-            <a href="#" class="arrow-nav">›</a>
+            <a href="#calendar" class="arrow-nav" id="next-month">›</a>
         </div>
         <div class="calendar-grid">
             <div class="day-name">ПН</div>
@@ -94,43 +98,113 @@
             <div class="day-name">ПТ</div>
             <div class="day-name">СБ</div>
             <div class="day-name">ВС</div>
-            <div class="day-cell" contenteditable="true"></div>
-            <div class="day-cell" contenteditable="true">1</div>
-            <div class="day-cell" contenteditable="true">2</div>
-            <div class="day-cell" contenteditable="true">3</div>
-            <div class="day-cell" contenteditable="true">4</div>
-            <div class="day-cell" contenteditable="true">5</div>
-            <div class="day-cell" contenteditable="true">6</div>
-            <div class="day-cell" contenteditable="true">7</div>
-            <div class="day-cell" contenteditable="true">8</div>
-            <div class="day-cell" contenteditable="true">9</div>
-            <div class="day-cell" contenteditable="true">10</div>
-            <div class="day-cell" contenteditable="true">11</div>
-            <div class="day-cell" contenteditable="true">12</div>
-            <div class="day-cell" contenteditable="true">13</div>
-            <div class="day-cell" contenteditable="true">14</div>
-            <div class="day-cell" contenteditable="true">15</div>
-            <div class="day-cell" contenteditable="true">16</div>
-            <div class="day-cell" contenteditable="true">17</div>
-            <div class="day-cell" contenteditable="true">18</div>
-            <div class="day-cell" contenteditable="true">19</div>
-            <div class="day-cell" contenteditable="true">20</div>
-            <div class="day-cell" contenteditable="true">21</div>
-            <div class="day-cell" contenteditable="true">22</div>
-            <div class="day-cell" contenteditable="true">23</div>
-            <div class="day-cell" contenteditable="true">24</div>
-            <div class="day-cell" contenteditable="true">25</div>
-            <div class="day-cell" contenteditable="true">26</div>
-            <div class="day-cell" contenteditable="true">27</div>
-            <div class="day-cell" contenteditable="true">28</div>
-            <div class="day-cell" contenteditable="true">29</div>
-            <div class="day-cell" contenteditable="true">30</div>
-            <div class="day-cell today" contenteditable="true">31</div>
-            <div class="day-cell" contenteditable="true"></div>
-            <div class="day-cell" contenteditable="true"></div>
-            <div class="day-cell" contenteditable="true"></div>
+            <div class="day-cell empty-cell"></div>
+            <div class="day-cell"><span class="day-num">1</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">2</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">3</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">4</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">5</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">6</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">7</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">8</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">9</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">10</span><div class="day-note" contenteditable="true">Поход к ветеринару</div></div>
+            <div class="day-cell"><span class="day-num">11</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">12</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">13</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">14</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">15</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">16</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">17</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">18</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">19</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">20</span><div class="day-note" contenteditable="true">Запись на груминг</div></div>
+            <div class="day-cell"><span class="day-num">21</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">22</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">23</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">24</span><div class="day-note" contenteditable="true">Плановая прививка</div></div>
+            <div class="day-cell"><span class="day-num">25</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">26</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">27</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">28</span><div class="day-note" contenteditable="true">Купить корм</div></div>
+            <div class="day-cell"><span class="day-num">29</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell"><span class="day-num">30</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell today"><span class="day-num">31</span><div class="day-note" contenteditable="true"></div></div>
+            <div class="day-cell empty-cell"></div>
+            <div class="day-cell empty-cell"></div>
+            <div class="day-cell empty-cell"></div>
         </div>
+        <div class="calendar-hint">Нажмите на любую дату, чтобы добавить заметку, и нажмите Enter</div>
         <div class="bone-logo">
             <img src="img/KostLogo.png" alt="PetCare">
         </div>
     </section>
+
+    <section id="reminders" class="reminder-section">
+        <div class="reminder-content">
+            <div class="reminder-stack" id="reminder-stack">
+                <div class="stack-layer layer-5"></div>
+                <div class="stack-layer layer-4"></div>
+                <div class="stack-layer layer-3"></div>
+                <div class="stack-layer layer-2"></div>
+                <div class="stack-layer layer-1"></div>
+                <div class="reminder-card" id="reminder-card" title="Нажмите, чтобы завершить текущее напоминание">
+                    <div class="reminder-date">
+                        <span id="rem-day">20/12</span>
+                        <span id="rem-time">17:30</span>
+                    </div>
+                    <div class="reminder-text" id="rem-text">Запись на груминг</div>
+                </div>
+            </div>
+            <img src="img/cat.png" alt="Котёнок" class="reminder-cat">
+        </div>
+    </section>
+
+    <section id="diary" class="lists-section">
+        <div class="lists-container">
+            <div class="list-column">
+                <h2 class="list-title">Like</h2>
+                <div class="list-dot"></div>
+                <div class="list-content" id="like-list"></div>
+                <div class="add-item" id="like-add" style="display: none;">
+                    <input type="text" id="like-input" class="add-input" placeholder="Добавить пункт...">
+                </div>
+            </div>
+            <div class="list-column">
+                <h2 class="list-title">Dont like</h2>
+                <div class="list-dot"></div>
+                <div class="list-content" id="dontlike-list"></div>
+                <div class="add-item" id="dontlike-add" style="display: none;">
+                    <input type="text" id="dontlike-input" class="add-input" placeholder="Добавить пункт...">
+                </div>
+            </div>
+            <div class="list-column">
+                <h2 class="list-title">Forbidden</h2>
+                <div class="list-dot"></div>
+                <div class="list-content" id="forbidden-list"></div>
+                <div class="add-item" id="forbidden-add" style="display: none;">
+                    <input type="text" id="forbidden-input" class="add-input" placeholder="Добавить пункт...">
+                </div>
+            </div>
+
+        </div>
+        <div class="lists-buttons">
+            <button type="button" class="list-btn edit-btn" id="edit-btn">Редактировать</button>
+            <button type="button" class="list-btn save-btn" id="save-btn">Сохранить</button>
+        </div>
+    </section>
+
+    <footer class="footer-petcare">
+        <div class="footer-waves"></div>
+        <div class="footer-content">
+            <img src="img/homaki.png" alt="Хомяки" class="footer-hamsters">
+            <div class="footer-info">
+                <img src="img/PetCare.png" alt="PetCare" class="footer-logo">
+                <div class="footer-copy">© 2026 &nbsp;•&nbsp; с любовью к своим хвостикам</div>
+            </div>
+        </div>
+        <div class="footer-bottom-line"></div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
